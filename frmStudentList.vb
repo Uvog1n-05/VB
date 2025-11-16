@@ -1,3 +1,8 @@
+ ' frmStudentList.vb
+ ' Purpose: Shows a list of students in a DataGridView backed by an
+ ' in-memory DataTable. Provides simple search and clear functionality.
+ ' The dummy student data is populated on load.
+ 
 Imports System.Data
 Imports System.Windows.Forms
 

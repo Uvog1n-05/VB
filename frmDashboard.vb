@@ -1,3 +1,10 @@
+' frmDashboard.vb
+' Purpose: Main application dashboard. Hosts navigation buttons and a
+' content panel where other forms or controls are shown. Handles
+' navigation events to load `frmManageExams`, `frmScheduleExam`,
+' `frmStudentList`, and `frmScoreManagement`. Maintains a reference
+' to the login form (`ParentLogin`) so the login can be shown on logout.
+'
 Imports System
 Imports System.Windows.Forms
 

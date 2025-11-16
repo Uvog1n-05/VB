@@ -1,3 +1,8 @@
+ ' frmLogin.vb
+ ' Purpose: Login form UI. Performs simple UI-only validation of
+ ' username/password and opens the `frmDashboard` when credentials are
+ ' provided. Wires the `btnLogin` click event to `btnLogin_Click`.
+ 
 Imports System.Windows.Forms
 Imports System.Drawing
 

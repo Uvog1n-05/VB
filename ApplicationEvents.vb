@@ -1,4 +1,10 @@
-﻿Imports Microsoft.VisualBasic.ApplicationServices
+﻿ ' ApplicationEvents.vb
+ ' Purpose: Application-level event container for the Visual Basic "My"
+ ' namespace. Lists available application events and provides the
+ ' partial MyApplication class for handling startup, shutdown and other
+ ' application-wide behaviors.
+ 
+Imports Microsoft.VisualBasic.ApplicationServices
 
 Namespace My
     ' The following events are available for MyApplication:

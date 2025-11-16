@@ -1,3 +1,9 @@
+ ' frmScheduleExam.vb
+ ' Purpose: Provides scheduling UI to assign exams to classes, set
+ ' dates/times, and manage a simple in-memory schedule DataTable. The
+ ' form populates dropdowns with dummy exam/class/room data and allows
+ ' adding or rescheduling entries shown in a DataGridView.
+ 
 Imports System.Data
 Imports System.Windows.Forms
 

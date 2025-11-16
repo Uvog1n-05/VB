@@ -1,3 +1,9 @@
+ ' frmDashboard.Designer.vb
+ ' Purpose: Designer-generated code for the dashboard UI. Declares
+ ' panels, navigation buttons and the content panel used by
+ ' `frmDashboard`. Contains `InitializeComponent` and dispose logic.
+ ' This file is managed by the Windows Forms designer; avoid manual edits.
+
 <Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class frmDashboard
     Inherits System.Windows.Forms.Form

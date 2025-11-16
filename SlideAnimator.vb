@@ -1,3 +1,9 @@
+ ' SlideAnimator.vb
+ ' Purpose: Simple utility class that animates a control sliding into
+ ' view. Uses a Timer to step the control's `Left` position until it
+ ' reaches the target. Constructor accepts a control, direction and
+ ' optional duration and callback.
+ 
 Imports System
 Imports System.Windows.Forms
 Imports System.Drawing

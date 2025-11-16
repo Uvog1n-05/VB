@@ -1,3 +1,8 @@
+ ' frmScoreManagement.Designer.vb
+ ' Purpose: Designer-generated UI for score management. Declares
+ ' controls used to filter, view and interact with exam scores.
+ ' Managed by the Windows Forms designer.
+
 <Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class frmScoreManagement
     Inherits System.Windows.Forms.Form

@@ -1,3 +1,8 @@
+ ' frmScoreManagement.vb
+ ' Purpose: UI for loading and viewing student scores for exams. Uses a
+ ' DataTable (`scoresTable`) with dummy records and supports filtering
+ ' by exam and class. Binds data to `dgvScores`.
+ 
 Imports System.Data
 Imports System.Windows.Forms
 

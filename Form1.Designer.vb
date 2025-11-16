@@ -1,4 +1,10 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+﻿ ' Form1.Designer.vb
+ ' Purpose: Designer-generated layout for `Form1`. Contains the
+ ' InitializeComponent implementation that configures controls and
+ ' layout for the form. This file is maintained by the Windows Forms
+ ' designer; avoid manual edits unless necessary.
+
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Form1
     Inherits System.Windows.Forms.Form
 

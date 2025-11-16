@@ -1,3 +1,9 @@
+ ' frmManageExams.vb
+ ' Purpose: Manages the exam master list. Creates a dummy in-memory
+ ' DataTable of exams, exposes simple search and refresh behavior, and
+ ' binds the data to a DataGridView (`dgvExams`). This form is used by
+ ' the dashboard navigation.
+ 
 Imports System.Data
 Imports System.Windows.Forms
 

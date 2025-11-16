@@ -1,3 +1,8 @@
+ ' frmScheduleExam.Designer.vb
+ ' Purpose: Designer-generated layout for scheduling exams. Declares
+ ' comboboxes, date/time pickers, DataGridView and buttons for
+ ' assigning and rescheduling exams. Managed by the Windows Forms designer.
+
 <Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class frmScheduleExam
     Inherits System.Windows.Forms.Form

@@ -1,3 +1,8 @@
+ ' frmManageExams.Designer.vb
+ ' Purpose: Designer-generated layout for the Manage Exams form. Declares
+ ' data grid view, search textbox and buttons used to display and
+ ' manipulate exam entries. Managed by Windows Forms designer.
+
 <Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class frmManageExams
     Inherits System.Windows.Forms.Form

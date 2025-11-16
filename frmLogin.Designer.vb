@@ -1,3 +1,8 @@
+ ' frmLogin.Designer.vb
+ ' Purpose: Designer-generated layout for the login UI. Defines labels,
+ ' textboxes, buttons and their visual properties. Managed by the
+ ' Windows Forms designer; avoid manual changes unless necessary.
+
 <Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class frmLogin
     Inherits System.Windows.Forms.Form
