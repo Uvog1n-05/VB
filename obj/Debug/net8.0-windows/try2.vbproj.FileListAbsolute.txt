@@ -1,0 +1,16 @@
+C:\Users\lukes\source\repos\try2\try2\bin\Debug\net8.0-windows\try2.exe
+C:\Users\lukes\source\repos\try2\try2\bin\Debug\net8.0-windows\try2.deps.json
+C:\Users\lukes\source\repos\try2\try2\bin\Debug\net8.0-windows\try2.runtimeconfig.json
+C:\Users\lukes\source\repos\try2\try2\bin\Debug\net8.0-windows\try2.dll
+C:\Users\lukes\source\repos\try2\try2\bin\Debug\net8.0-windows\try2.pdb
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\try2.Form1.resources
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\try2.vbproj.GenerateResource.cache
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\try2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\try2.AssemblyInfoInputs.cache
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\try2.AssemblyInfo.vb
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\try2.vbproj.CoreCompileInputs.cache
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\try2.dll
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\refint\try2.dll
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\try2.pdb
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\try2.genruntimeconfig.cache
+C:\Users\lukes\source\repos\try2\try2\obj\Debug\net8.0-windows\ref\try2.dll
